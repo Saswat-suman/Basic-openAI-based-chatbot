@@ -1,6 +1,7 @@
 # Basic-openAI-based-chatbot
 # 🤖 Basic OpenAI-Based Chatbot
 
+
 A simple interactive AI chatbot built using Python and the OpenAI Python SDK, with OpenRouter as the API provider.
 
 This project was developed as a beginner-friendly introduction to working with AI APIs in Python.
@@ -111,3 +112,4 @@ Through this project, I learned:
 **Saswat Suman**
 
 Built as a learning project while exploring Python and AI API development.
+project url = https://roadmap.sh/projects/openai-api-python
