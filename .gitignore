@@ -1,0 +1,6 @@
+venv/
+.env
+__pycache__/
+*.pyc
+api_practice.py
+test_env.py
